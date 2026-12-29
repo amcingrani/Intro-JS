@@ -68,21 +68,21 @@ const product1 = {
   price: 4,
   quantity: 0,
   productId: 120,
-  image: "https://unsplash.com/photos/two-cherries-vbAEHCrvXZ0"
+  image: "https://images.unsplash.com/photo-1559181567-c3190ca9959b?q=80&w=928&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
 };
 const product2 = {
   name: "carton of strawberries",
   price: 5,
   quantity: 0,
   productId: 121,
-  image:"https://unsplash.com/photos/red-strawberry-fruit-with-white-background-xnRg3xDcNnE"
+  image:"https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?q=80&w=830&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
 };
 const product3 = {
   name: "bag of oranges",
   price: 10,
   quantity: 0,
   productId: 122,
-  image: "https://unsplash.com/photos/orange-fruit-U1iYwZ8Dx7k"
+  image: "https://images.unsplash.com/photo-1557800636-894a64c1696f?q=80&w=930&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
 };
 
 const products = [product1, product2, product3];
